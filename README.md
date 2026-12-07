@@ -192,3 +192,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 - [Chapter 086 - Remove Sensitive Data from Git History](./chapters/086-remove-sensitive-history.md)
 
 - [Chapter 087 - Plan Releases with Versions and Tags](./chapters/087-plan-releases.md)
+
+- [Chapter 088 - Set Team Rules for Safer Collaboration](./chapters/088-team-repository-safeguards.md)
