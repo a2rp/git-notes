@@ -1,6 +1,6 @@
 ﻿# Git Notes
 
-A beginner-friendly, command-first guide to Git and collaborative version control. The chapters move from local repository basics to branching, remote collaboration, recovery, automation, and hosted Git workflows. Examples use safe sample names and explain what each command changes.
+A beginner-friendly, command-first guide to Git and collaborative version control. This course contains 80 chapters and moves from local repository basics to branching, remote collaboration, recovery, automation, and hosted Git workflows. Examples use safe sample names and explain what each command changes.
 
 Every chapter includes a plain-language explanation, command examples, a solved exercise, and a solved practical challenge. Read the explanation first, run examples in a temporary practice repository, and check status before and after commands that alter history or files.
 
@@ -96,6 +96,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
