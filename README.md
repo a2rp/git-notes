@@ -186,3 +186,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 - [Chapter 083 - Choose the Right Merge and Resolve Conflicts](./chapters/083-choose-merge-strategy.md)
 
 - [Chapter 084 - Search History and Exchange Patches](./chapters/084-search-history-and-patches.md)
+
+- [Chapter 085 - Work Efficiently with Large Repositories](./chapters/085-large-repositories.md)
