@@ -57,6 +57,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 049 - Resolve Merge Conflicts Deliberately](./chapters/049-resolve-merge-conflicts.md)
 - [Chapter 050 - Automate Checks and Delivery](./chapters/050-automate-checks-with-cicd.md)
 - [Chapter 051 - Automate Local Checks with Hooks](./chapters/051-automate-local-checks-with-hooks.md)
+- [Chapter 052 - Use Submodules for Nested Repositories](./chapters/052-use-submodules-for-nested-repositories.md)
 
 ## How to practice
 
@@ -69,6 +70,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
