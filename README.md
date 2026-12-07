@@ -37,6 +37,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 029 - Publish a Local Branch](./chapters/029-publish-a-local-branch.md)
 - [Chapter 030 - Use a Review-Based Hosting Flow](./chapters/030-use-a-review-based-hosting-flow.md)
 - [Chapter 031 - Publish a Static Project](./chapters/031-publish-a-static-project.md)
+- [Chapter 032 - Use a Graphical Git Client](./chapters/032-use-a-graphical-git-client.md)
 
 ## How to practice
 
@@ -49,6 +50,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
