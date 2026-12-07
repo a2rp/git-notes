@@ -44,6 +44,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 036 - Reverse a Commit with Revert](./chapters/036-reverse-a-commit-with-revert.md)
 - [Chapter 037 - Understand Reset Modes](./chapters/037-move-a-branch-with-reset.md)
 - [Chapter 038 - Clean Untracked Files Safely](./chapters/038-remove-untracked-files-safely.md)
+- [Chapter 039 - Amend the Latest Local Commit](./chapters/039-amend-the-latest-commit.md)
 
 ## How to practice
 
@@ -56,6 +57,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
