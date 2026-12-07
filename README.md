@@ -68,6 +68,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 060 - Publish Static Pages from a Project](./chapters/060-publish-static-pages-from-a-bitbucket-project.md)
 - [Chapter 061 - Fork a Project for Independent Contribution](./chapters/061-fork-a-bitbucket-project.md)
 - [Chapter 062 - Clone a Bitbucket Repository](./chapters/062-clone-a-bitbucket-repository.md)
+- [Chapter 063 - Send a Pull Request for a Bitbucket Branch](./chapters/063-send-a-bitbucket-pull-request.md)
 
 ## How to practice
 
@@ -80,6 +81,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
