@@ -84,6 +84,8 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 076 - Solve Essential Git Exercises](./chapters/076-solve-essential-git-exercises.md)
 - [Chapter 077 - Complete Solved Git Terminal Challenges](./chapters/077-complete-git-terminal-challenges.md)
 - [Chapter 078 - Check Understanding with a Solved Git Quiz](./chapters/078-check-understanding-with-a-solved-git-quiz.md)
+- [Chapter 079 - Follow a Practical Git Syllabus](./chapters/079-follow-a-practical-git-syllabus.md)
+- [Chapter 080 - Follow a Four-Week Git Study Plan](./chapters/080-follow-a-four-week-git-study-plan.md)
 
 ## How to practice
 
@@ -96,6 +98,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
