@@ -35,6 +35,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 027 - Understand Remote-Tracking Branches](./chapters/027-understand-remote-branches.md)
 - [Chapter 028 - Track and Update a Remote Branch](./chapters/028-track-and-update-a-remote-branch.md)
 - [Chapter 029 - Publish a Local Branch](./chapters/029-publish-a-local-branch.md)
+- [Chapter 030 - Use a Review-Based Hosting Flow](./chapters/030-use-a-review-based-hosting-flow.md)
 
 ## How to practice
 
@@ -47,6 +48,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
