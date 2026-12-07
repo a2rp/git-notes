@@ -77,6 +77,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 069 - Publish Static Pages from a Project](./chapters/069-publish-static-pages-from-a-gitlab-project.md)
 - [Chapter 070 - Fork a Project for Independent Contribution](./chapters/070-fork-a-gitlab-project.md)
 - [Chapter 071 - Clone a GitLab Project](./chapters/071-clone-a-gitlab-project.md)
+- [Chapter 072 - Send a Merge Request](./chapters/072-send-a-gitlab-merge-request.md)
 
 ## How to practice
 
@@ -89,6 +90,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
