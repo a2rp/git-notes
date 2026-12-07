@@ -28,6 +28,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 020 - Connect a Local Repository to a Remote](./chapters/020-connect-to-a-remote.md)
 - [Chapter 021 - Secure Git Access with SSH Keys](./chapters/021-protect-access-with-ssh.md)
 - [Chapter 022 - Add an SSH Remote](./chapters/022-add-an-ssh-remote.md)
+- [Chapter 023 - Set or Change a Remote URL](./chapters/023-change-a-remote-url.md)
 
 ## How to practice
 
@@ -40,6 +41,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
