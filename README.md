@@ -78,6 +78,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 070 - Fork a Project for Independent Contribution](./chapters/070-fork-a-gitlab-project.md)
 - [Chapter 071 - Clone a GitLab Project](./chapters/071-clone-a-gitlab-project.md)
 - [Chapter 072 - Send a Merge Request](./chapters/072-send-a-gitlab-merge-request.md)
+- [Chapter 073 - Review Git with a Solved Assessment](./chapters/073-mixed-git-assessment.md)
 
 ## How to practice
 
@@ -90,6 +91,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
