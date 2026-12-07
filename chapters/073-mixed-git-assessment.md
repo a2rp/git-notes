@@ -1,10 +1,10 @@
-﻿# Chapter 073 - Review Git with a Solved Assessment
+# Chapter 073 - Review Git with a Solved Assessment
 
 ## Instructions
 
 Try each item before reading its answer. Work in a disposable repository. This is a mixed assessment of local history, branches, remotes, recovery, and collaboration.
 
-## Questions — solved
+## Questions - solved
 
 1. **A file is modified but not staged. What will an ordinary commit include?**  
    **Answer:** It will not include that edit. Stage it with git add, then inspect git diff --cached.

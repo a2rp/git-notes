@@ -1,4 +1,4 @@
-﻿# Chapter 044 - Control File Behavior with Attributes
+# Chapter 044 - Control File Behavior with Attributes
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 - Committing private keys, local secrets, or generated binary data.
 - Assuming a signature or file pointer contains or validates the full underlying content.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does text=auto help with?
 
@@ -34,7 +34,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 
 **Check:** Inspect the relevant index, attribute, or signature state with the commands shown before committing.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Add a simple text and binary rule, then inspect the attribute Git applies.
 

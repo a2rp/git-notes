@@ -1,4 +1,4 @@
-﻿# Chapter 022 - Add an SSH Remote
+# Chapter 022 - Add an SSH Remote
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing a sample URL without replacing the host, owner, and project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why can SSH authentication succeed while a push is rejected?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the configured remote and current branch with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Add an SSH remote, verify its URL, and list remote refs.
 

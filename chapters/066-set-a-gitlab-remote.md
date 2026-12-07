@@ -1,4 +1,4 @@
-﻿# Chapter 066 - Set a GitLab Remote
+# Chapter 066 - Set a GitLab Remote
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 - Committing directly to a protected default branch.
 - Publishing secrets in project files or command output.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Does changing a GitLab remote URL erase local work?
 
@@ -34,7 +34,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 
 **Check:** Verify the remote and upstream with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Configure the SSH URL for origin and confirm fetch and push destinations.
 

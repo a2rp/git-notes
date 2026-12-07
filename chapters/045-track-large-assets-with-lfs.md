@@ -1,4 +1,4 @@
-﻿# Chapter 045 - Track Large Assets with Large-File Storage
+# Chapter 045 - Track Large Assets with Large-File Storage
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 - Committing private keys, local secrets, or generated binary data.
 - Assuming a signature or file pointer contains or validates the full underlying content.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why should tracking rules be committed with the project?
 
@@ -34,7 +34,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 
 **Check:** Inspect the relevant index, attribute, or signature state with the commands shown before committing.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Track a large design file and verify that its rule and pointer are staged.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 075 - Practice Git in a Safe Terminal
+# Chapter 075 - Practice Git in a Safe Terminal
 
 ## A safe practice environment
 
@@ -31,7 +31,7 @@ git commit -m "Update sandbox instructions"
 git show --stat HEAD
 ~~~
 
-## Exercises — solved
+## Exercises - solved
 
 1. **Do you need a compiler to learn staging and commits?**  
    **Answer:** No. Git operates on files of any type.
@@ -42,7 +42,7 @@ git show --stat HEAD
 3. **How can you confirm Git is installed?**  
    **Answer:** Run git --version.
 
-## Terminal challenge — solved
+## Terminal challenge - solved
 
 **Task:** Create a two-file project, commit only one file, then stage the second file in a separate commit.
 

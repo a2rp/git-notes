@@ -1,4 +1,4 @@
-﻿# Chapter 067 - Edit Code Through a Hosted Project Interface
+# Chapter 067 - Edit Code Through a Hosted Project Interface
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Use a feature branch for reviewable work. Inspect outgoing commits and diffs, ru
 - Using paths that work at a domain root but fail under a project subpath.
 - Confusing a merge request with a direct push.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** When is local editing preferable to a quick web edit?
 
@@ -34,7 +34,7 @@ Use a feature branch for reviewable work. Inspect outgoing commits and diffs, ru
 
 **Check:** Verify the branch and outgoing changes with **git status -sb** and **git diff origin/main...HEAD**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Make a small documentation change on a branch and publish it for review.
 

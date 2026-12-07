@@ -1,4 +1,4 @@
-﻿# Chapter 074 - Learn the Git Glossary and Quick Reference
+# Chapter 074 - Learn the Git Glossary and Quick Reference
 
 ## Core vocabulary
 
@@ -43,7 +43,7 @@ git diff --cached
 git reflog
 ~~~
 
-## Exercises — solved
+## Exercises - solved
 
 1. **What is the index?**  
    **Answer:** The staging area that holds the next commit snapshot.

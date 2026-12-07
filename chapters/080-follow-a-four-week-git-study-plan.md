@@ -1,10 +1,10 @@
-﻿# Chapter 080 - Follow a Four-Week Git Study Plan
+# Chapter 080 - Follow a Four-Week Git Study Plan
 
 ## Study rhythm
 
 Use 30–45 minute sessions. Spend about one third reading, one third running commands in a sandbox, and one third explaining the result in your own words. Keep a small log with the command, observed state, and lesson learned.
 
-## Week 1 — Local foundations
+## Week 1 - Local foundations
 
 - **Day 1:** Chapters 001–006. Initialize repositories, configure identity, track files.
 - **Day 2:** Chapters 007–011. Stage selected content, commit, rename, tag, stash.
@@ -14,7 +14,7 @@ Use 30–45 minute sessions. Spend about one third reading, one third running co
 
 **Solved checkpoint:** Create a file, stage it, review the staged diff, commit, and verify with git show.
 
-## Week 2 — Branch and remote collaboration
+## Week 2 - Branch and remote collaboration
 
 - **Day 1:** Chapters 022–026. SSH remotes, URL changes, pull, and push.
 - **Day 2:** Chapters 027–031. Remote-tracking branches, upstreams, review workflow, static publishing.
@@ -24,7 +24,7 @@ Use 30–45 minute sessions. Spend about one third reading, one third running co
 
 **Solved checkpoint:** Use git fetch, inspect the remote commits, pull with fast-forward-only, then publish a focused branch with upstream tracking.
 
-## Week 3 — Recovery and advanced tools
+## Week 3 - Recovery and advanced tools
 
 - **Day 1:** Chapters 037–041. Reset, clean preview, amend, rebase, reflog.
 - **Day 2:** Chapters 042–046. Recovery, ignore rules, attributes, large files, signing.
@@ -34,7 +34,7 @@ Use 30–45 minute sessions. Spend about one third reading, one third running co
 
 **Solved checkpoint:** Find a prior branch position with reflog, create a rescue branch, and inspect the recovered commit.
 
-## Week 4 — Hosted workflows and review
+## Week 4 - Hosted workflows and review
 
 - **Day 1:** Chapters 055–063. Hosted project setup and the first provider workflow.
 - **Day 2:** Chapters 064–072. The second provider workflow and merge-request practice.
@@ -42,7 +42,7 @@ Use 30–45 minute sessions. Spend about one third reading, one third running co
 - **Day 4:** Chapters 077–078. Solve the challenges and quiz without looking at answers first.
 - **Day 5:** Chapters 079–080. Review the syllabus, repeat weak areas, and complete the final project.
 
-## Final project — solved workflow
+## Final project - solved workflow
 
 Create a repository for a small notes project. Add a README and ignore file. Create a feature branch, make a focused change, inspect and stage only intended files, commit with a clear message, publish the branch, and prepare a review summary. After integration, pull the stable branch and create an annotated version tag.
 

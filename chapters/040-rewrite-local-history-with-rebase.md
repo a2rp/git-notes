@@ -1,4 +1,4 @@
-﻿# Chapter 040 - Rebase Commits onto a New Base
+# Chapter 040 - Rebase Commits onto a New Base
 
 ## Core idea
 
@@ -27,7 +27,7 @@ The examples distinguish inspection from mutation. First identify the target com
 - Rewriting a commit that collaborators already depend on.
 - Treating a reflog as permanent or shared backup storage.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why should shared commits not be rebased casually?
 
@@ -35,7 +35,7 @@ The examples distinguish inspection from mutation. First identify the target com
 
 **Check:** In practice, use a disposable repository and confirm the before-and-after state with **git status** and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Rebase a private feature branch onto the latest main and inspect its log.
 

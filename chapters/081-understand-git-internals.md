@@ -1,4 +1,4 @@
-﻿# Chapter 081 - Understand Git's Internal Data Model
+# Chapter 081 - Understand Git's Internal Data Model
 
 Git stores snapshots and names that point to them. Knowing the basic model makes commands such as commit, branch, and checkout easier to reason about.
 
@@ -57,7 +57,7 @@ git diff --cached -- README.md
 
 This is why checking the staged diff before committing is useful: the index is the exact proposed snapshot.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **Name the place where `git add` puts the next snapshot's content.**  
    **Solution:** The index, also called the staging area.
@@ -66,7 +66,7 @@ This is why checking the staged diff before committing is useful: the index is t
 3. **Does a branch contain all project files?**  
    **Solution:** No. It is a reference that points to a commit; that commit points to a tree snapshot.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Inspect the current branch name, commit ID, and the object kind at `HEAD` without changing anything.
 

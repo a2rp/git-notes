@@ -1,6 +1,6 @@
-﻿# Chapter 078 - Check Understanding with a Solved Git Quiz
+# Chapter 078 - Check Understanding with a Solved Git Quiz
 
-## Quiz — questions with answers
+## Quiz - questions with answers
 
 Choose one answer, then compare with the explanation.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 012 - Read Commit History
+# Chapter 012 - Read Commit History
 
 ## Core idea
 
@@ -25,7 +25,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does --all add to a graph log?
 
@@ -33,7 +33,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Show a compact graph of all local branches and identify the current branch.
 

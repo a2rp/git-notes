@@ -1,4 +1,4 @@
-﻿# Chapter 085 - Work Efficiently with Large Repositories
+# Chapter 085 - Work Efficiently with Large Repositories
 
 Large repositories can be slow to clone or check out. Git has options to reduce the files or history downloaded, but each option changes what is available locally.
 
@@ -64,7 +64,7 @@ git ls-tree -r -l HEAD
 
 The second command shows sizes for files in the current tree where available. A file removed from the current version may still be present in old commits. If a large or private file entered history, deleting it from the working tree does not remove historical copies; follow the sensitive-data cleanup process.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **Check out only `docs` and `tools/cli` in a monorepo.**  
    **Solution:** `git sparse-checkout init --cone` followed by `git sparse-checkout set docs tools/cli`.
@@ -73,7 +73,7 @@ The second command shows sizes for files in the current tree where available. A 
 3. **Can sparse checkout hide sensitive files from repository history?**  
    **Solution:** No. It changes the working-tree selection only; it is not access control or history removal.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Configure a temporary clone to check out only `docs/` and `examples/`, confirm the selected directories, then restore all paths.
 

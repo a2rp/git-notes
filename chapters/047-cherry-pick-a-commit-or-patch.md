@@ -1,4 +1,4 @@
-﻿# Chapter 047 - Apply a Commit or Patch Selectively
+# Chapter 047 - Apply a Commit or Patch Selectively
 
 ## Core idea
 
@@ -26,7 +26,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 - Treating local hooks as enforcement that cannot be bypassed.
 - Giving automated jobs broader permissions or secrets than they need.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Does cherry-pick preserve the original commit ID?
 
@@ -34,7 +34,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 
 **Check:** Confirm the resulting commit, conflict state, or test result before proceeding.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Apply one isolated fix commit to a release branch and inspect the result.
 

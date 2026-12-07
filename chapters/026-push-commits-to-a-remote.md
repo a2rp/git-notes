@@ -1,4 +1,4 @@
-﻿# Chapter 026 - Push Local Commits to a Remote
+# Chapter 026 - Push Local Commits to a Remote
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing a sample URL without replacing the host, owner, and project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What should you do after a non-fast-forward rejection?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the configured remote and current branch with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Publish a new feature branch and set its upstream tracking reference.
 

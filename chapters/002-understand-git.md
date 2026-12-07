@@ -1,4 +1,4 @@
-﻿# Chapter 002 - Understand Git and Version History
+# Chapter 002 - Understand Git and Version History
 
 ## Core idea
 
@@ -25,7 +25,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 - Copying a command without replacing sample paths or names.
 - Treating local history and remote history as automatically synchronized.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What is the difference between a commit and a branch name?
 
@@ -33,7 +33,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 
 **Check:** Run **git status** after the exercise and explain which repository layer changed.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Inspect a repository and summarize its latest three commits.
 

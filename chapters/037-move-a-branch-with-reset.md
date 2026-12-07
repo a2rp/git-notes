@@ -1,4 +1,4 @@
-﻿# Chapter 037 - Understand Reset Modes
+# Chapter 037 - Understand Reset Modes
 
 ## Core idea
 
@@ -28,7 +28,7 @@ The examples distinguish inspection from mutation. First identify the target com
 - Rewriting a commit that collaborators already depend on.
 - Treating a reflog as permanent or shared backup storage.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Which reset mode keeps working-tree edits but unstages them?
 
@@ -36,7 +36,7 @@ The examples distinguish inspection from mutation. First identify the target com
 
 **Check:** In practice, use a disposable repository and confirm the before-and-after state with **git status** and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** In a disposable repository, unstage changes without deleting the file edits.
 

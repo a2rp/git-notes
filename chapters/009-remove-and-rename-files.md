@@ -1,4 +1,4 @@
-﻿# Chapter 009 - Remove and Rename Tracked Files
+# Chapter 009 - Remove and Rename Tracked Files
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why use git mv instead of a normal rename?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Rename a tracked draft, then inspect and commit the staged result.
 

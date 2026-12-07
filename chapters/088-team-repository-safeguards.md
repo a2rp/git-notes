@@ -1,4 +1,4 @@
-﻿# Chapter 088 - Set Team Rules for Safer Collaboration
+# Chapter 088 - Set Team Rules for Safer Collaboration
 
 A repository becomes easier to maintain when a team agrees on how changes are reviewed, tested, merged, and released. Git supplies the history; hosting controls and automation help enforce the team's process.
 
@@ -67,7 +67,7 @@ git push -u origin feature/validate-inputs
 
 Open a change request, wait for required reviews and checks, address feedback in focused commits, then merge using the repository's chosen strategy. Delete the short-lived branch after confirming the merge.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **A test check is informative but people can still merge when it fails. How can the team enforce it?**  
    **Solution:** Configure the check as required for the protected target branch.
@@ -76,7 +76,7 @@ Open a change request, wait for required reviews and checks, address feedback in
 3. **Where should production deployment credentials live?**  
    **Solution:** In a protected secret store scoped to the deployment environment, never in source files or workflow text.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Propose a minimal safe merge policy for a small production repository.
 

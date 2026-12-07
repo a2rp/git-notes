@@ -1,4 +1,4 @@
-﻿# Chapter 061 - Fork a Project for Independent Contribution
+# Chapter 061 - Fork a Project for Independent Contribution
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 - Assuming a hosted editor bypasses review rules.
 - Using root-relative asset paths that fail under a project subpath.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why push a contribution branch to the fork?
 
@@ -34,7 +34,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 
 **Check:** Verify remotes with **git remote -v**, branch state with **git status -sb**, and the staged change with **git diff --cached**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Configure a fork and source remote, fetch source history, and publish a feature branch to the fork.
 

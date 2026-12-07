@@ -1,4 +1,4 @@
-﻿# Chapter 050 - Automate Checks and Delivery
+# Chapter 050 - Automate Checks and Delivery
 
 ## Core idea
 
@@ -26,7 +26,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 - Treating local hooks as enforcement that cannot be bypassed.
 - Giving automated jobs broader permissions or secrets than they need.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What is a useful first automated pipeline for a small project?
 
@@ -34,7 +34,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 
 **Check:** Confirm the resulting commit, conflict state, or test result before proceeding.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Define a pipeline with a test step that must pass before a release job can run.
 

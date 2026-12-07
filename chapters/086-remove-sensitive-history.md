@@ -1,4 +1,4 @@
-﻿# Chapter 086 - Remove Sensitive Data from Git History
+# Chapter 086 - Remove Sensitive Data from Git History
 
 A password, token, private key, or personal record is exposed as soon as it is committed to a shared repository. Deleting the file in a later commit does not erase older commits. Treat it as a security incident, not just a cleanup task.
 
@@ -59,7 +59,7 @@ secrets/
 
 Ignore rules stop future untracked files from being added automatically. They do not erase already tracked content or history.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **A token was committed and then deleted in a later commit. Is it safe?**  
    **Solution:** No. Revoke or rotate it immediately; old commits may still contain it.
@@ -68,7 +68,7 @@ Ignore rules stop future untracked files from being added automatically. They do
 3. **Does adding `.env` to `.gitignore` remove a previously committed `.env`?**  
    **Solution:** No. It only affects untracked files going forward. Remove it from the index if needed and rewrite history if sensitive content was exposed.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** A real credential was committed in `config/secrets.env`. Outline the safe response without printing the credential.
 

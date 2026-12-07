@@ -1,4 +1,4 @@
-﻿# Chapter 007 - Stage Selected Changes Carefully
+# Chapter 007 - Stage Selected Changes Carefully
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What is the purpose of the staging area?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Stage only one file from a repository with several modified files and inspect the staged patch.
 

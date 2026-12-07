@@ -1,4 +1,4 @@
-﻿# Chapter 063 - Send a Pull Request for a Bitbucket Branch
+# Chapter 063 - Send a Pull Request for a Bitbucket Branch
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 - Committing directly to a protected default branch.
 - Publishing secrets in project files or command output.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does the three-dot diff compare for a feature review?
 
@@ -34,7 +34,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 
 **Check:** Verify the remote and upstream with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Publish a feature branch and prepare a review summary based on its diff and commits.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 048 - Find a Regression with Bisect
+# Chapter 048 - Find a Regression with Bisect
 
 ## Core idea
 
@@ -27,7 +27,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 - Treating local hooks as enforcement that cannot be bypassed.
 - Giving automated jobs broader permissions or secrets than they need.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why does bisect need known good and known bad points?
 
@@ -35,7 +35,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 
 **Check:** Confirm the resulting commit, conflict state, or test result before proceeding.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Automate a reproducible regression test across commits and clean up the bisect session afterward.
 

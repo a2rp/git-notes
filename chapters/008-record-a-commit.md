@@ -1,4 +1,4 @@
-﻿# Chapter 008 - Record Clear Commits
+# Chapter 008 - Record Clear Commits
 
 ## Core idea
 
@@ -25,7 +25,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Will an unstaged change be included in an ordinary commit?
 
@@ -33,7 +33,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Review a staged patch, commit it, and verify the resulting snapshot.
 

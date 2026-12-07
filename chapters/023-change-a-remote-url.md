@@ -1,4 +1,4 @@
-﻿# Chapter 023 - Set or Change a Remote URL
+# Chapter 023 - Set or Change a Remote URL
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing a sample URL without replacing the host, owner, and project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Does changing a remote URL change local commits?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the configured remote and current branch with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Replace an old remote URL with the correct SSH URL and verify it.
 

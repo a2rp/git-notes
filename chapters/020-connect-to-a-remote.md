@@ -1,4 +1,4 @@
-﻿# Chapter 020 - Connect a Local Repository to a Remote
+# Chapter 020 - Connect a Local Repository to a Remote
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does -u set on the first push?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Connect a local main branch to a new remote and publish it.
 

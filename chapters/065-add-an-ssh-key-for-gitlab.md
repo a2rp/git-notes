@@ -1,4 +1,4 @@
-﻿# Chapter 065 - Add SSH Authentication for GitLab
+# Chapter 065 - Add SSH Authentication for GitLab
 
 ## Core idea
 
@@ -28,7 +28,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 - Committing directly to a protected default branch.
 - Publishing secrets in project files or command output.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why might a machine with several keys need an SSH host alias?
 
@@ -36,7 +36,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 
 **Check:** Verify the remote and upstream with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create an SSH identity, load it, and verify the public fingerprint without exposing the private key.
 

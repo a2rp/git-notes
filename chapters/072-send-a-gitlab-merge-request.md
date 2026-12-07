@@ -1,4 +1,4 @@
-﻿# Chapter 072 - Send a Merge Request
+# Chapter 072 - Send a Merge Request
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep a fork as the writable destination and the source as the upstream when you 
 - Requesting review before the branch is pushed or the diff is checked.
 - Treating a shallow history as if it contained all commits.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What should you verify before requesting a merge?
 
@@ -34,7 +34,7 @@ Keep a fork as the writable destination and the source as the upstream when you 
 
 **Check:** Confirm the branch, remote, and outgoing commits with **git status -sb**, **git remote -v**, and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Publish a feature branch and gather its diff and commit list for a merge request description.
 

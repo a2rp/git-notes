@@ -1,4 +1,4 @@
-﻿# Chapter 014 - Trace Line History with Blame
+# Chapter 014 - Trace Line History with Blame
 
 ## Core idea
 
@@ -25,7 +25,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Does blame identify who is responsible for a bug?
 
@@ -33,7 +33,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Find who last changed lines 10 through 20 of a file and inspect that commit.
 

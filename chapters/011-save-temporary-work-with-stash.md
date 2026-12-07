@@ -1,4 +1,4 @@
-﻿# Chapter 011 - Save Temporary Work with Stash
+# Chapter 011 - Save Temporary Work with Stash
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** How can you apply a stash but keep it in the stash list?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Save tracked and untracked work with a message, return it later, and verify the changes.
 

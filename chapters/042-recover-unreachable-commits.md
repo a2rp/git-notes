@@ -1,4 +1,4 @@
-﻿# Chapter 042 - Recover Commits and Lost Work
+# Chapter 042 - Recover Commits and Lost Work
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 - Committing private keys, local secrets, or generated binary data.
 - Assuming a signature or file pointer contains or validates the full underlying content.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What should you do after locating a valuable dangling commit?
 
@@ -34,7 +34,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 
 **Check:** Inspect the relevant index, attribute, or signature state with the commands shown before committing.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Locate a known prior commit in the reflog and anchor it with a rescue branch.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 064 - Start a GitLab Project
+# Chapter 064 - Start a GitLab Project
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 - Committing directly to a protected default branch.
 - Publishing secrets in project files or command output.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What should you check before pushing an existing local repository to a newly created project?
 
@@ -34,7 +34,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 
 **Check:** Verify the remote and upstream with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Connect a local main branch to an empty hosted project and verify upstream.
 

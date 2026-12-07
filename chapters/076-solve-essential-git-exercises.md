@@ -1,6 +1,6 @@
-﻿# Chapter 076 - Solve Essential Git Exercises
+# Chapter 076 - Solve Essential Git Exercises
 
-## Exercises — solved
+## Exercises - solved
 
 Run these in a disposable repository.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 062 - Clone a Bitbucket Repository
+# Chapter 062 - Clone a Bitbucket Repository
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 - Committing directly to a protected default branch.
 - Publishing secrets in project files or command output.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What local remote name does a normal clone create?
 
@@ -34,7 +34,7 @@ The hosting interface manages project settings and reviews. Git manages local sn
 
 **Check:** Verify the remote and upstream with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Clone a project into a named folder and verify its origin and checked-out branch.
 

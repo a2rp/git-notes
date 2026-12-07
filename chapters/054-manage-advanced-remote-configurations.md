@@ -1,4 +1,4 @@
-﻿# Chapter 054 - Manage Advanced Remote Configurations
+# Chapter 054 - Manage Advanced Remote Configurations
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 - Confusing fetch URLs, push URLs, and local tracking branches.
 - Registering or sharing a private key instead of the public key.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Can one remote have different fetch and push destinations?
 
@@ -34,7 +34,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 
 **Check:** Verify the repository metadata with **git status**, **git remote -v**, or the submodule/worktree inspection command.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Inspect every remote and list its fetch and push URLs before publishing.
 

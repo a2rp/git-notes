@@ -1,4 +1,4 @@
-﻿# Chapter 003 - Install Git and Verify the Setup
+# Chapter 003 - Install Git and Verify the Setup
 
 ## Core idea
 
@@ -25,7 +25,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 - Copying a command without replacing sample paths or names.
 - Treating local history and remote history as automatically synchronized.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does “command not found” usually mean after installation?
 
@@ -33,7 +33,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 
 **Check:** Run **git status** after the exercise and explain which repository layer changed.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Verify the installation and create a temporary repository.
 

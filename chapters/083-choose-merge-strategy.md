@@ -1,4 +1,4 @@
-﻿# Chapter 083 - Choose the Right Merge and Resolve Conflicts
+# Chapter 083 - Choose the Right Merge and Resolve Conflicts
 
 A merge combines histories. Before choosing a strategy, understand the branch shape and inspect what each side changed.
 
@@ -62,7 +62,7 @@ git rerere status
 
 It helps with recurring conflicts but does not replace review of the resulting file.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **Require a simple fast-forward and fail otherwise.**  
    **Solution:** `git merge --ff-only feature/report`.
@@ -71,7 +71,7 @@ It helps with recurring conflicts but does not replace review of the resulting f
 3. **You accidentally selected the incoming side for a conflict.**  
    **Solution:** Before continuing, edit the file to the correct combined result, stage it again, and inspect the staged diff. If the merge is still underway and recovery is unclear, abort and restart from a clean state.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Safely integrate `feature/report` only if a fast-forward is possible; if it is not, inspect the divergence instead of creating an unexpected merge.
 

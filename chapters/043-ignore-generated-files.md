@@ -1,4 +1,4 @@
-﻿# Chapter 043 - Ignore Generated and Local Files
+# Chapter 043 - Ignore Generated and Local Files
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 - Committing private keys, local secrets, or generated binary data.
 - Assuming a signature or file pointer contains or validates the full underlying content.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why can a file listed in .gitignore still appear as modified?
 
@@ -34,7 +34,7 @@ Use the inspection command first to see which rule applies. Then make the smalle
 
 **Check:** Inspect the relevant index, attribute, or signature state with the commands shown before committing.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Ignore local environment and generated output while preserving a tracked local file on disk.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 087 - Plan Releases with Versions and Tags
+# Chapter 087 - Plan Releases with Versions and Tags
 
 A release is a named, reviewed point in project history that users can identify and reproduce. A tag provides a stable name for a commit; a release process adds validation, notes, and distribution steps around it.
 
@@ -69,7 +69,7 @@ git checkout --detach v1.5.0
 
 A detached checkout is suitable for inspection or building. Do not commit release work from a detached state unless you intentionally create or switch to a branch.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **A backward-compatible bug fix is released after `3.2.1`. Which version component usually changes?**  
    **Solution:** The patch component, producing `3.2.2` under the stated policy.
@@ -78,7 +78,7 @@ A detached checkout is suitable for inspection or building. Do not commit releas
 3. **How do you publish one reviewed tag?**  
    **Solution:** Verify it with `git show v1.5.0`, then run `git push origin v1.5.0`.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Create a release tag for the current reviewed commit, verify what it points to, and push only that tag.
 

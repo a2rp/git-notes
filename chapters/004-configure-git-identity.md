@@ -1,4 +1,4 @@
-﻿# Chapter 004 - Configure Your Commit Identity
+# Chapter 004 - Configure Your Commit Identity
 
 ## Core idea
 
@@ -25,7 +25,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 - Copying a command without replacing sample paths or names.
 - Treating local history and remote history as automatically synchronized.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** How can one repository use a different email from the global value?
 
@@ -33,7 +33,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 
 **Check:** Run **git status** after the exercise and explain which repository layer changed.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Set a repository-specific name and confirm its source.
 

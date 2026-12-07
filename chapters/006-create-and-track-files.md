@@ -1,4 +1,4 @@
-﻿# Chapter 006 - Create Files and Start Tracking Them
+# Chapter 006 - Create Files and Start Tracking Them
 
 ## Core idea
 
@@ -25,7 +25,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 - Copying a command without replacing sample paths or names.
 - Treating local history and remote history as automatically synchronized.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why can a changed file still be absent from the next commit?
 
@@ -33,7 +33,7 @@ The commands above demonstrate the normal sequence for this topic. First inspect
 
 **Check:** Run **git status** after the exercise and explain which repository layer changed.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Task:** Create a note, inspect it as untracked, then stage and review it.
 

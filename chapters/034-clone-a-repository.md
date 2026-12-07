@@ -1,4 +1,4 @@
-﻿# Chapter 034 - Clone a Repository
+# Chapter 034 - Clone a Repository
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing sample branch or path names without checking the actual project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does a clone configure by default?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the current branch, staging state, and recent history with **git status -sb** and **git log --oneline**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Clone a project into a chosen directory, inspect the branch and remote, and verify a clean tree.
 

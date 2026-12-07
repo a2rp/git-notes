@@ -1,4 +1,4 @@
-﻿# Chapter 029 - Publish a Local Branch
+# Chapter 029 - Publish a Local Branch
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing sample branch or path names without checking the actual project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why is -u useful on the first push?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the current branch and its upstream with **git status -sb** and **git branch -vv**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Publish a branch and verify it has an upstream tracking reference.
 

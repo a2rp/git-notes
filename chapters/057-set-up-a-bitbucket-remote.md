@@ -1,4 +1,4 @@
-﻿# Chapter 057 - Set Up a Bitbucket Remote
+# Chapter 057 - Set Up a Bitbucket Remote
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 - Assuming a hosted editor bypasses review rules.
 - Using root-relative asset paths that fail under a project subpath.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does origin represent in this setup?
 
@@ -34,7 +34,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 
 **Check:** Verify remotes with **git remote -v**, branch state with **git status -sb**, and the staged change with **git diff --cached**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Set an SSH origin and verify its fetch and push URLs.
 

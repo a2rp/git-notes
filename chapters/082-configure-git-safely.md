@@ -1,4 +1,4 @@
-﻿# Chapter 082 - Configure Git Safely Across Projects
+# Chapter 082 - Configure Git Safely Across Projects
 
 Git settings can apply to every repository, one repository, or one worktree. Choosing the right scope prevents a project-specific preference from surprising you elsewhere.
 
@@ -78,7 +78,7 @@ git config --show-origin --get core.autocrlf
 
 Avoid repeatedly switching `core.autocrlf` in an existing project; that can make many files appear modified. Agree on a repository policy first.
 
-## Exercises — solved
+## Exercises - solved
 
 1. **Set a preference in only the current repository.**  
    **Solution:** Run `git config --local pull.ff only` inside that repository.
@@ -87,7 +87,7 @@ Avoid repeatedly switching `core.autocrlf` in an existing project; that can make
 3. **A token was accidentally committed. Is deleting it from the latest file enough?**  
    **Solution:** No. Revoke the token immediately. It may remain in history, clones, caches, or logs, so coordinate history cleanup too.
 
-## Coding challenge — solved
+## Coding challenge - solved
 
 **Challenge:** Configure a repository to reject non-fast-forward pulls and verify the value's source.
 

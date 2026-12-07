@@ -1,4 +1,4 @@
-﻿# Chapter 041 - Find Recent Reference Changes with Reflog
+# Chapter 041 - Find Recent Reference Changes with Reflog
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The examples distinguish inspection from mutation. First identify the target com
 - Rewriting a commit that collaborators already depend on.
 - Treating a reflog as permanent or shared backup storage.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Can another clone use your reflog entries?
 
@@ -34,7 +34,7 @@ The examples distinguish inspection from mutation. First identify the target com
 
 **Check:** In practice, use a disposable repository and confirm the before-and-after state with **git status** and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Inspect the reflog and create a rescue branch at a known earlier entry.
 

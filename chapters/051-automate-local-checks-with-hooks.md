@@ -1,4 +1,4 @@
-﻿# Chapter 051 - Automate Local Checks with Hooks
+# Chapter 051 - Automate Local Checks with Hooks
 
 ## Core idea
 
@@ -26,7 +26,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 - Treating local hooks as enforcement that cannot be bypassed.
 - Giving automated jobs broader permissions or secrets than they need.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Can a local pre-commit hook guarantee that every pushed change passed tests?
 
@@ -34,7 +34,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 
 **Check:** Confirm the resulting commit, conflict state, or test result before proceeding.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Add a pre-commit hook that rejects whitespace errors in staged changes.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 033 - Fork a Repository for Independent Work
+# Chapter 033 - Fork a Repository for Independent Work
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing sample branch or path names without checking the actual project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why add an upstream remote to a fork clone?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the current branch, staging state, and recent history with **git status -sb** and **git log --oneline**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Configure origin for your fork and upstream for the source, then list both.
 

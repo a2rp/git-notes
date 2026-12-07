@@ -1,4 +1,4 @@
-﻿# Chapter 030 - Use a Review-Based Hosting Flow
+# Chapter 030 - Use a Review-Based Hosting Flow
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing sample branch or path names without checking the actual project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why open a review request instead of pushing directly to the shared main branch?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the current branch and its upstream with **git status -sb** and **git branch -vv**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Prepare a focused change on a feature branch and publish it for review.
 

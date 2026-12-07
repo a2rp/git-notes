@@ -1,4 +1,4 @@
-﻿# Chapter 079 - Follow a Practical Git Syllabus
+# Chapter 079 - Follow a Practical Git Syllabus
 
 ## Course outcomes
 
@@ -37,7 +37,7 @@ By the end of this course, a learner should be able to:
 3. **How can you verify course progress?**  
    **Answer:** Keep a learning log recording concepts practiced, commands run, and mistakes recovered from.
 
-## Final syllabus challenge — solved
+## Final syllabus challenge - solved
 
 **Task:** Complete one end-to-end feature workflow.
 

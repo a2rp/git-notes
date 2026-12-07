@@ -1,4 +1,4 @@
-﻿# Chapter 001 - Follow the Git Learning Roadmap
+# Chapter 001 - Follow the Git Learning Roadmap
 
 ## The main idea
 
@@ -50,7 +50,7 @@ Commands that discard changes can destroy work. Check **git status** and **git d
 
 After editing notes, status shows one modified file. **git diff** reviews unstaged edits. **git add notes.md** moves the selected snapshot into staging. **git diff --cached** reviews exactly what the next commit will contain. A commit with a clear message records that snapshot locally. A later push sends it to the configured remote.
 
-## Exercises — solved
+## Exercises - solved
 
 1. Does **git add** create a commit?  
    **Answer:** No. It stages content. **git commit** records the staged snapshot.
@@ -61,7 +61,7 @@ After editing notes, status shows one modified file. **git diff** reviews unstag
 3. Which command previews unstaged edits?  
    **Answer:** **git diff**. Use **git diff --cached** for staged edits.
 
-## Terminal challenge — solved
+## Terminal challenge - solved
 
 **Task:** Start a repository, create a file, stage it, commit it, and inspect the new history.
 

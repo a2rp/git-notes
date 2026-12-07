@@ -1,4 +1,4 @@
-﻿# Chapter 049 - Resolve Merge Conflicts Deliberately
+# Chapter 049 - Resolve Merge Conflicts Deliberately
 
 ## Core idea
 
@@ -28,7 +28,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 - Treating local hooks as enforcement that cannot be bypassed.
 - Giving automated jobs broader permissions or secrets than they need.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What does staging a conflicted file communicate?
 
@@ -36,7 +36,7 @@ First identify the target commit, branch, or file. Apply only the intended chang
 
 **Check:** Confirm the resulting commit, conflict state, or test result before proceeding.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Resolve one file by keeping the intended lines from both sides, check for leftover markers, then complete the merge.
 

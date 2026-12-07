@@ -1,4 +1,4 @@
-﻿# Chapter 060 - Publish Static Pages from a Project
+# Chapter 060 - Publish Static Pages from a Project
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 - Assuming a hosted editor bypasses review rules.
 - Using root-relative asset paths that fail under a project subpath.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why test a page under its project path rather than only at the domain root?
 
@@ -34,7 +34,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 
 **Check:** Verify remotes with **git remote -v**, branch state with **git status -sb**, and the staged change with **git diff --cached**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Prepare a small static documentation folder and commit its entry page and stylesheet.
 

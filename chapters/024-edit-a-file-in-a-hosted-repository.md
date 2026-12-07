@@ -1,4 +1,4 @@
-﻿# Chapter 024 - Edit Project Files in a Hosted Editor
+# Chapter 024 - Edit Project Files in a Hosted Editor
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing a sample URL without replacing the host, owner, and project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** When should a hosted editor change be proposed through a review rather than committed directly to main?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the configured remote and current branch with **git remote -v** and **git status -sb**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create a focused documentation branch, commit one edit, and prepare it for review.
 

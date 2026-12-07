@@ -1,4 +1,4 @@
-﻿# Chapter 059 - Work with Branches in a Hosted Project
+# Chapter 059 - Work with Branches in a Hosted Project
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 - Assuming a hosted editor bypasses review rules.
 - Using root-relative asset paths that fail under a project subpath.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why create a branch from the fetched main reference?
 
@@ -34,7 +34,7 @@ Keep the source project and your writable copy distinct. Inspect remotes, create
 
 **Check:** Verify remotes with **git remote -v**, branch state with **git status -sb**, and the staged change with **git diff --cached**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create and publish a branch from the latest remote main.
 

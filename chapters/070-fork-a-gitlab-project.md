@@ -1,4 +1,4 @@
-﻿# Chapter 070 - Fork a Project for Independent Contribution
+# Chapter 070 - Fork a Project for Independent Contribution
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Keep a fork as the writable destination and the source as the upstream when you 
 - Requesting review before the branch is pushed or the diff is checked.
 - Treating a shallow history as if it contained all commits.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why should a contribution usually be pushed to your fork?
 
@@ -34,7 +34,7 @@ Keep a fork as the writable destination and the source as the upstream when you 
 
 **Check:** Confirm the branch, remote, and outgoing commits with **git status -sb**, **git remote -v**, and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Add an upstream source remote, branch from its main line, and verify the branch before editing.
 

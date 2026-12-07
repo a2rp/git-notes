@@ -1,4 +1,4 @@
-﻿# Chapter 056 - Add an SSH Key for Hosted Access
+# Chapter 056 - Add an SSH Key for Hosted Access
 
 ## Core idea
 
@@ -28,7 +28,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 - Confusing fetch URLs, push URLs, and local tracking branches.
 - Registering or sharing a private key instead of the public key.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Which key file is safe to register with the hosting account?
 
@@ -36,7 +36,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 
 **Check:** Verify the repository metadata with **git status**, **git remote -v**, or the submodule/worktree inspection command.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create and load an SSH identity, then inspect the public-key fingerprint.
 

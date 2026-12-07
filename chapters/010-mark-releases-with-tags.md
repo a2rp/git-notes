@@ -1,4 +1,4 @@
-﻿# Chapter 010 - Mark Releases with Tags
+# Chapter 010 - Mark Releases with Tags
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes history or files.
 - Reusing sample names without checking whether the path exists.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What is the main difference between an annotated tag and a lightweight tag?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Explain which files or history references changed, then confirm with **git status**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create an annotated release tag for the current commit, inspect it, then publish that tag.
 

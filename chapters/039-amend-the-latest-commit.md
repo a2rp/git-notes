@@ -1,4 +1,4 @@
-﻿# Chapter 039 - Amend the Latest Local Commit
+# Chapter 039 - Amend the Latest Local Commit
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The examples distinguish inspection from mutation. First identify the target com
 - Rewriting a commit that collaborators already depend on.
 - Treating a reflog as permanent or shared backup storage.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Does amending keep the old commit ID?
 
@@ -34,7 +34,7 @@ The examples distinguish inspection from mutation. First identify the target com
 
 **Check:** In practice, use a disposable repository and confirm the before-and-after state with **git status** and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Add a missed local file to the latest unpublished commit and inspect the new commit.
 

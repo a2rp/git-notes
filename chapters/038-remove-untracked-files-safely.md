@@ -1,4 +1,4 @@
-﻿# Chapter 038 - Clean Untracked Files Safely
+# Chapter 038 - Clean Untracked Files Safely
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The examples distinguish inspection from mutation. First identify the target com
 - Rewriting a commit that collaborators already depend on.
 - Treating a reflog as permanent or shared backup storage.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What should happen before running git clean -fd?
 
@@ -34,7 +34,7 @@ The examples distinguish inspection from mutation. First identify the target com
 
 **Check:** In practice, use a disposable repository and confirm the before-and-after state with **git status** and **git log**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Preview untracked files and directories that would be deleted without deleting them.
 

@@ -1,4 +1,4 @@
-﻿# Chapter 053 - Work on Multiple Branches with Worktrees
+# Chapter 053 - Work on Multiple Branches with Worktrees
 
 ## Core idea
 
@@ -26,7 +26,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 - Confusing fetch URLs, push URLs, and local tracking branches.
 - Registering or sharing a private key instead of the public key.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** What is shared between linked worktrees?
 
@@ -34,7 +34,7 @@ The commands illustrate the local Git side of the workflow. Hosted permissions a
 
 **Check:** Verify the repository metadata with **git status**, **git remote -v**, or the submodule/worktree inspection command.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create a separate worktree for an existing review branch, inspect it, then remove it safely.
 

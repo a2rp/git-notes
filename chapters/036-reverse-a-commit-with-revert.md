@@ -1,4 +1,4 @@
-﻿# Chapter 036 - Reverse a Commit with Revert
+# Chapter 036 - Reverse a Commit with Revert
 
 ## Core idea
 
@@ -26,7 +26,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 - Skipping the inspection step before an operation that changes remote state.
 - Reusing sample branch or path names without checking the actual project.
 
-## Exercises — solved
+## Exercises - solved
 
 **Question:** Why is revert usually safer than reset for a published change?
 
@@ -34,7 +34,7 @@ Treat each command as an operation on a specific layer: working files, staging i
 
 **Check:** Confirm the current branch, staging state, and recent history with **git status -sb** and **git log --oneline**.
 
-## Terminal coding challenge — solved
+## Terminal coding challenge - solved
 
 **Task:** Create a new commit that reverses a selected published commit and inspect the result.
 
