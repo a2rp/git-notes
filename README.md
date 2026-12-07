@@ -190,3 +190,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 - [Chapter 085 - Work Efficiently with Large Repositories](./chapters/085-large-repositories.md)
 
 - [Chapter 086 - Remove Sensitive Data from Git History](./chapters/086-remove-sensitive-history.md)
+
+- [Chapter 087 - Plan Releases with Versions and Tags](./chapters/087-plan-releases.md)
