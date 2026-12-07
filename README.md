@@ -7,11 +7,11 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Chapters
 
 - [Chapter 001 - Follow the Git Learning Roadmap](./chapters/001-follow-the-git-learning-roadmap.md)
-- [Chapter 002 - Understand Git and Version History](./chapters/002-understand-git)
-- [Chapter 003 - Install Git and Verify the Setup](./chapters/003-install-git)
-- [Chapter 004 - Configure Your Commit Identity](./chapters/004-configure-git-identity)
-- [Chapter 005 - Start a Repository and Connect the Basic Workflow](./chapters/005-start-a-repository)
-- [Chapter 006 - Create Files and Start Tracking Them](./chapters/006-create-and-track-files)
+- [Chapter 002 - Understand Git and Version History](./chapters/002-understand-git.md)
+- [Chapter 003 - Install Git and Verify the Setup](./chapters/003-install-git.md)
+- [Chapter 004 - Configure Your Commit Identity](./chapters/004-configure-git-identity.md)
+- [Chapter 005 - Start a Repository and Connect the Basic Workflow](./chapters/005-start-a-repository.md)
+- [Chapter 006 - Create Files and Start Tracking Them](./chapters/006-create-and-track-files.md)
 
 ## How to practice
 
@@ -24,6 +24,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
