@@ -75,6 +75,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 067 - Edit Code Through a Hosted Project Interface](./chapters/067-edit-code-through-gitlab.md)
 - [Chapter 068 - Work with Branches in a Hosted Project](./chapters/068-work-with-gitlab-branches.md)
 - [Chapter 069 - Publish Static Pages from a Project](./chapters/069-publish-static-pages-from-a-gitlab-project.md)
+- [Chapter 070 - Fork a Project for Independent Contribution](./chapters/070-fork-a-gitlab-project.md)
 
 ## How to practice
 
@@ -87,6 +88,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
