@@ -47,6 +47,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 039 - Amend the Latest Local Commit](./chapters/039-amend-the-latest-commit.md)
 - [Chapter 040 - Rebase Commits onto a New Base](./chapters/040-rewrite-local-history-with-rebase.md)
 - [Chapter 041 - Find Recent Reference Changes with Reflog](./chapters/041-find-lost-work-with-reflog.md)
+- [Chapter 042 - Recover Commits and Lost Work](./chapters/042-recover-unreachable-commits.md)
 
 ## How to practice
 
@@ -59,6 +60,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
