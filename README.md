@@ -56,6 +56,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 048 - Find a Regression with Bisect](./chapters/048-find-a-regression-with-bisect.md)
 - [Chapter 049 - Resolve Merge Conflicts Deliberately](./chapters/049-resolve-merge-conflicts.md)
 - [Chapter 050 - Automate Checks and Delivery](./chapters/050-automate-checks-with-cicd.md)
+- [Chapter 051 - Automate Local Checks with Hooks](./chapters/051-automate-local-checks-with-hooks.md)
 
 ## How to practice
 
@@ -68,6 +69,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
