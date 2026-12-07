@@ -184,3 +184,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 - [Chapter 082 - Configure Git Safely Across Projects](./chapters/082-configure-git-safely.md)
 
 - [Chapter 083 - Choose the Right Merge and Resolve Conflicts](./chapters/083-choose-merge-strategy.md)
+
+- [Chapter 084 - Search History and Exchange Patches](./chapters/084-search-history-and-patches.md)
