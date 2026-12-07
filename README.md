@@ -16,6 +16,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 008 - Record Clear Commits](./chapters/008-record-a-commit.md)
 - [Chapter 009 - Remove and Rename Tracked Files](./chapters/009-remove-and-rename-files.md)
 - [Chapter 010 - Mark Releases with Tags](./chapters/010-mark-releases-with-tags.md)
+- [Chapter 011 - Save Temporary Work with Stash](./chapters/011-save-temporary-work-with-stash.md)
 
 ## How to practice
 
@@ -28,6 +29,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
