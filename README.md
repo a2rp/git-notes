@@ -82,6 +82,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 074 - Learn the Git Glossary and Quick Reference](./chapters/074-git-glossary-and-quick-reference.md)
 - [Chapter 075 - Practice Git in a Safe Terminal](./chapters/075-practice-git-in-a-safe-terminal.md)
 - [Chapter 076 - Solve Essential Git Exercises](./chapters/076-solve-essential-git-exercises.md)
+- [Chapter 077 - Complete Solved Git Terminal Challenges](./chapters/077-complete-git-terminal-challenges.md)
 
 ## How to practice
 
@@ -94,6 +95,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
