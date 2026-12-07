@@ -41,6 +41,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 033 - Fork a Repository for Independent Work](./chapters/033-fork-a-repository.md)
 - [Chapter 034 - Clone a Repository](./chapters/034-clone-a-repository.md)
 - [Chapter 035 - Send a Review Request](./chapters/035-send-a-review-request.md)
+- [Chapter 036 - Reverse a Commit with Revert](./chapters/036-reverse-a-commit-with-revert.md)
 
 ## How to practice
 
@@ -53,6 +54,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
