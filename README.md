@@ -13,6 +13,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 005 - Start a Repository and Connect the Basic Workflow](./chapters/005-start-a-repository.md)
 - [Chapter 006 - Create Files and Start Tracking Them](./chapters/006-create-and-track-files.md)
 - [Chapter 007 - Stage Selected Changes Carefully](./chapters/007-stage-selected-changes.md)
+- [Chapter 008 - Record Clear Commits](./chapters/008-record-a-commit.md)
 
 ## How to practice
 
@@ -25,6 +26,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
