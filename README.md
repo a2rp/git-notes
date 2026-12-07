@@ -188,3 +188,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 - [Chapter 084 - Search History and Exchange Patches](./chapters/084-search-history-and-patches.md)
 
 - [Chapter 085 - Work Efficiently with Large Repositories](./chapters/085-large-repositories.md)
+
+- [Chapter 086 - Remove Sensitive Data from Git History](./chapters/086-remove-sensitive-history.md)
