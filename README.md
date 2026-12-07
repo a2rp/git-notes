@@ -21,6 +21,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 013 - Compare Changes with Diff](./chapters/013-compare-changes-with-diff.md)
 - [Chapter 014 - Trace Line History with Blame](./chapters/014-trace-lines-with-blame.md)
 - [Chapter 015 - Find Help for Git Commands](./chapters/015-get-help-for-git.md)
+- [Chapter 016 - Create and Switch Branches Safely](./chapters/016-work-with-branches.md)
 
 ## How to practice
 
@@ -33,6 +34,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
