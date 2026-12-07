@@ -62,6 +62,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 054 - Manage Advanced Remote Configurations](./chapters/054-manage-advanced-remote-configurations.md)
 - [Chapter 055 - Start a Hosted Code Project](./chapters/055-get-started-with-a-hosted-code-project.md)
 - [Chapter 056 - Add an SSH Key for Hosted Access](./chapters/056-add-an-ssh-key-for-hosted-access.md)
+- [Chapter 057 - Set Up a Bitbucket Remote](./chapters/057-set-up-a-bitbucket-remote.md)
 
 ## How to practice
 
@@ -74,6 +75,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
