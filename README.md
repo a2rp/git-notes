@@ -49,6 +49,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 041 - Find Recent Reference Changes with Reflog](./chapters/041-find-lost-work-with-reflog.md)
 - [Chapter 042 - Recover Commits and Lost Work](./chapters/042-recover-unreachable-commits.md)
 - [Chapter 043 - Ignore Generated and Local Files](./chapters/043-ignore-generated-files.md)
+- [Chapter 044 - Control File Behavior with Attributes](./chapters/044-control-file-behavior-with-attributes.md)
 
 ## How to practice
 
@@ -61,6 +62,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
