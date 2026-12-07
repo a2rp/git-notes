@@ -52,6 +52,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 044 - Control File Behavior with Attributes](./chapters/044-control-file-behavior-with-attributes.md)
 - [Chapter 045 - Track Large Assets with Large-File Storage](./chapters/045-track-large-assets-with-lfs.md)
 - [Chapter 046 - Sign and Verify Commits](./chapters/046-sign-commits-and-tags.md)
+- [Chapter 047 - Apply a Commit or Patch Selectively](./chapters/047-cherry-pick-a-commit-or-patch.md)
 
 ## How to practice
 
@@ -64,6 +65,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
