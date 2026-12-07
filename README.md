@@ -40,6 +40,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 032 - Use a Graphical Git Client](./chapters/032-use-a-graphical-git-client.md)
 - [Chapter 033 - Fork a Repository for Independent Work](./chapters/033-fork-a-repository.md)
 - [Chapter 034 - Clone a Repository](./chapters/034-clone-a-repository.md)
+- [Chapter 035 - Send a Review Request](./chapters/035-send-a-review-request.md)
 
 ## How to practice
 
@@ -52,6 +53,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
