@@ -7,6 +7,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Chapters
 
 - [Chapter 001 - Follow the Git Learning Roadmap](./chapters/001-follow-the-git-learning-roadmap.md)
+- [Chapter 002 - Understand Git and Version History](./chapters/002-understand-git)
 
 ## How to practice
 
@@ -19,3 +20,4 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
