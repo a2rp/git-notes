@@ -180,3 +180,5 @@ Git foundations -> local history and inspection -> branches and collaboration ->
 
 
 - [Chapter 081 - Understand Git's Internal Data Model](./chapters/081-understand-git-internals.md)
+
+- [Chapter 082 - Configure Git Safely Across Projects](./chapters/082-configure-git-safely.md)
