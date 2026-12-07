@@ -54,6 +54,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 046 - Sign and Verify Commits](./chapters/046-sign-commits-and-tags.md)
 - [Chapter 047 - Apply a Commit or Patch Selectively](./chapters/047-cherry-pick-a-commit-or-patch.md)
 - [Chapter 048 - Find a Regression with Bisect](./chapters/048-find-a-regression-with-bisect.md)
+- [Chapter 049 - Resolve Merge Conflicts Deliberately](./chapters/049-resolve-merge-conflicts.md)
 
 ## How to practice
 
@@ -66,6 +67,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
