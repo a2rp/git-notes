@@ -32,6 +32,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 024 - Edit Project Files in a Hosted Editor](./chapters/024-edit-a-file-in-a-hosted-repository.md)
 - [Chapter 025 - Pull Updates from a Remote](./chapters/025-pull-updates-from-a-remote.md)
 - [Chapter 026 - Push Local Commits to a Remote](./chapters/026-push-commits-to-a-remote.md)
+- [Chapter 027 - Understand Remote-Tracking Branches](./chapters/027-understand-remote-branches.md)
 
 ## How to practice
 
@@ -44,6 +45,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
