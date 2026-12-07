@@ -26,6 +26,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 018 - Follow a Reliable Git Workflow](./chapters/018-follow-a-reliable-git-workflow.md)
 - [Chapter 019 - Keep a Clean and Safe History](./chapters/019-keep-a-clean-history-with-best-practices.md)
 - [Chapter 020 - Connect a Local Repository to a Remote](./chapters/020-connect-to-a-remote.md)
+- [Chapter 021 - Secure Git Access with SSH Keys](./chapters/021-protect-access-with-ssh.md)
 
 ## How to practice
 
@@ -38,6 +39,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
