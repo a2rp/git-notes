@@ -59,6 +59,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 051 - Automate Local Checks with Hooks](./chapters/051-automate-local-checks-with-hooks.md)
 - [Chapter 052 - Use Submodules for Nested Repositories](./chapters/052-use-submodules-for-nested-repositories.md)
 - [Chapter 053 - Work on Multiple Branches with Worktrees](./chapters/053-work-with-multiple-worktrees.md)
+- [Chapter 054 - Manage Advanced Remote Configurations](./chapters/054-manage-advanced-remote-configurations.md)
 
 ## How to practice
 
@@ -71,6 +72,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
