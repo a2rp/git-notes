@@ -25,6 +25,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 017 - Merge Branches into a Shared Line](./chapters/017-merge-branches.md)
 - [Chapter 018 - Follow a Reliable Git Workflow](./chapters/018-follow-a-reliable-git-workflow.md)
 - [Chapter 019 - Keep a Clean and Safe History](./chapters/019-keep-a-clean-history-with-best-practices.md)
+- [Chapter 020 - Connect a Local Repository to a Remote](./chapters/020-connect-to-a-remote.md)
 
 ## How to practice
 
@@ -37,6 +38,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
