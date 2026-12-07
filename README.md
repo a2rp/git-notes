@@ -15,6 +15,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 - [Chapter 007 - Stage Selected Changes Carefully](./chapters/007-stage-selected-changes.md)
 - [Chapter 008 - Record Clear Commits](./chapters/008-record-a-commit.md)
 - [Chapter 009 - Remove and Rename Tracked Files](./chapters/009-remove-and-rename-files.md)
+- [Chapter 010 - Mark Releases with Tags](./chapters/010-mark-releases-with-tags.md)
 
 ## How to practice
 
@@ -27,6 +28,7 @@ Every chapter includes a plain-language explanation, command examples, a solved 
 ## Learning path
 
 Git foundations -> local history and inspection -> branches and collaboration -> remotes and hosted workflows -> safe recovery -> repository maintenance and automation.
+
 
 
 
