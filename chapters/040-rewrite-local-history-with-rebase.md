@@ -53,3 +53,7 @@ git log --oneline --graph -8
 ## Remember
 
 When the goal is to undo a published change, prefer a new revert commit. Keep a rescue reference before experimenting with local history.
+
+## References
+
+- [git rebase](https://git-scm.com/docs/git-rebase)

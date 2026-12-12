@@ -52,3 +52,7 @@ git push -u origin feature/settings
 ## Remember
 
 Collaborative changes are safer when branches are focused, review is clear, and the stable branch stays protected.
+
+## References
+
+- [GitHub pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests)

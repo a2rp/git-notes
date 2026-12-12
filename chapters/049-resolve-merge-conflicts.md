@@ -54,3 +54,7 @@ git merge --continue
 ## Remember
 
 Automate repeatable checks, keep credentials private, and review every history-changing operation before publishing.
+
+## References
+
+- [Resolving merge conflicts](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)

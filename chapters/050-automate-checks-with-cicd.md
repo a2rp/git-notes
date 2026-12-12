@@ -57,3 +57,7 @@ jobs:
 ## Remember
 
 Automate repeatable checks, keep credentials private, and review every history-changing operation before publishing.
+
+## References
+
+- [GitHub Actions](https://docs.github.com/en/actions)

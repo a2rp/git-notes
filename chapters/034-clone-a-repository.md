@@ -51,3 +51,7 @@ git -C practice-copy status -sb
 ## Remember
 
 Review the effect before committing or undoing work. Prefer a new corrective commit when others may already depend on the published history.
+
+## References
+
+- [git clone](https://git-scm.com/docs/git-clone)

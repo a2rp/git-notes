@@ -54,3 +54,7 @@ git log --show-signature -1
 ## Remember
 
 Repository configuration is shared with collaborators. Make its effect explicit and check the diff before publishing it.
+
+## References
+
+- [Signing commits](https://git-scm.com/book/en/v2/Git-Tools-Signing-Your-Work)

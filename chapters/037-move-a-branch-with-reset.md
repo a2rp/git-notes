@@ -54,3 +54,7 @@ git status --short
 ## Remember
 
 When the goal is to undo a published change, prefer a new revert commit. Keep a rescue reference before experimenting with local history.
+
+## References
+
+- [git reset](https://git-scm.com/docs/git-reset)

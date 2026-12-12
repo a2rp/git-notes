@@ -52,3 +52,7 @@ git commit -m "Add static site source"
 ## Remember
 
 Collaborative changes are safer when branches are focused, review is clear, and the stable branch stays protected.
+
+## References
+
+- [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages)

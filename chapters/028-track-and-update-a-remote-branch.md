@@ -51,3 +51,7 @@ git branch -vv
 ## Remember
 
 Collaborative changes are safer when branches are focused, review is clear, and the stable branch stays protected.
+
+## References
+
+- [git fetch](https://git-scm.com/docs/git-fetch)

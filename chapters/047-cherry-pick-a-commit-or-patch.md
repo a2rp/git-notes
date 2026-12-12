@@ -51,3 +51,7 @@ git show --stat HEAD
 ## Remember
 
 Automate repeatable checks, keep credentials private, and review every history-changing operation before publishing.
+
+## References
+
+- [git cherry-pick](https://git-scm.com/docs/git-cherry-pick)

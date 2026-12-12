@@ -51,3 +51,7 @@ git log --oneline rescue/work -3
 ## Remember
 
 Repository configuration is shared with collaborators. Make its effect explicit and check the diff before publishing it.
+
+## References
+
+- [git fsck](https://git-scm.com/docs/git-fsck)

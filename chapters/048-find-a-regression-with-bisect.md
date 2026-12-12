@@ -54,3 +54,7 @@ git bisect reset
 ## Remember
 
 Automate repeatable checks, keep credentials private, and review every history-changing operation before publishing.
+
+## References
+
+- [git bisect](https://git-scm.com/docs/git-bisect)

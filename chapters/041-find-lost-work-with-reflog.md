@@ -51,3 +51,7 @@ git log --oneline rescue/before-reset -3
 ## Remember
 
 When the goal is to undo a published change, prefer a new revert commit. Keep a rescue reference before experimenting with local history.
+
+## References
+
+- [git reflog](https://git-scm.com/docs/git-reflog)

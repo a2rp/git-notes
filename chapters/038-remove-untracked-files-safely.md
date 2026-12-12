@@ -49,3 +49,7 @@ git clean -nd
 ## Remember
 
 When the goal is to undo a published change, prefer a new revert commit. Keep a rescue reference before experimenting with local history.
+
+## References
+
+- [git clean](https://git-scm.com/docs/git-clean)

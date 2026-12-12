@@ -51,3 +51,7 @@ git log --oneline origin/main..HEAD
 ## Remember
 
 Review the effect before committing or undoing work. Prefer a new corrective commit when others may already depend on the published history.
+
+## References
+
+- [About pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)

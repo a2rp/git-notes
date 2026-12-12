@@ -51,3 +51,7 @@ git branch -vv
 ## Remember
 
 A remote is a destination, not a backup by itself. Confirm what is published, protect credentials, and coordinate changes to shared branches.
+
+## References
+
+- [git push](https://git-scm.com/docs/git-push)

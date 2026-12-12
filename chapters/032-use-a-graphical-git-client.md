@@ -53,3 +53,7 @@ git show --stat HEAD
 ## Remember
 
 Review the effect before committing or undoing work. Prefer a new corrective commit when others may already depend on the published history.
+
+## References
+
+- [GitHub Desktop documentation](https://docs.github.com/en/desktop)

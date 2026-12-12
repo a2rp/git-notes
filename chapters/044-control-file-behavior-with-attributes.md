@@ -51,3 +51,7 @@ git check-attr diff -- image.png
 ## Remember
 
 Repository configuration is shared with collaborators. Make its effect explicit and check the diff before publishing it.
+
+## References
+
+- [gitattributes](https://git-scm.com/docs/gitattributes)

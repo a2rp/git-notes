@@ -50,3 +50,7 @@ git branch -a
 ## Remember
 
 Collaborative changes are safer when branches are focused, review is clear, and the stable branch stays protected.
+
+## References
+
+- [Remote branches](https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches)

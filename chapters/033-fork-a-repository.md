@@ -51,3 +51,7 @@ git fetch upstream
 ## Remember
 
 Review the effect before committing or undoing work. Prefer a new corrective commit when others may already depend on the published history.
+
+## References
+
+- [Fork a repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)

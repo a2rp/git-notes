@@ -52,3 +52,7 @@ git lfs ls-files
 ## Remember
 
 Repository configuration is shared with collaborators. Make its effect explicit and check the diff before publishing it.
+
+## References
+
+- [Git LFS](https://git-lfs.com/)

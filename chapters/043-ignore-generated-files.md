@@ -51,3 +51,7 @@ git status --short
 ## Remember
 
 Repository configuration is shared with collaborators. Make its effect explicit and check the diff before publishing it.
+
+## References
+
+- [gitignore](https://git-scm.com/docs/gitignore)

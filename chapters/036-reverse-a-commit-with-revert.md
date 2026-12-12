@@ -51,3 +51,7 @@ git log --oneline -4
 ## Remember
 
 Review the effect before committing or undoing work. Prefer a new corrective commit when others may already depend on the published history.
+
+## References
+
+- [git revert](https://git-scm.com/docs/git-revert)
