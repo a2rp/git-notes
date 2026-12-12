@@ -96,3 +96,7 @@ git format-patch -1 COMMIT_ID
 ~~~
 
 Replace `COMMIT_ID` with the candidate from the first command. Review the diff before sending the patch to another developer.
+
+## References
+
+- [git log](https://git-scm.com/docs/git-log)

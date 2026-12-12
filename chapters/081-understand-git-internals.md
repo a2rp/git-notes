@@ -79,3 +79,7 @@ git cat-file -t HEAD
 ~~~
 
 The output reports the branch, commit identifier, and `commit`. The commands only inspect repository metadata.
+
+## References
+
+- [Git internals](https://git-scm.com/book/en/v2/Git-Internals-Plumbing-and-Porcelain)

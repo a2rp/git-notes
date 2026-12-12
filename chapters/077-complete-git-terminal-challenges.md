@@ -99,3 +99,7 @@ git bisect reset
 ~~~
 
 **Answer:** Bisect reports the first change in the tested interval that transitions from good to bad, assuming the test is deterministic and the endpoints are correct.
+
+## References
+
+- [Git tutorial](https://git-scm.com/docs/gittutorial)

@@ -64,3 +64,7 @@ git diff origin/main...HEAD
 ## If you miss a session
 
 Resume at the next unfinished block rather than trying to double the workload. Repeat the command in the sandbox, write down the state transition, and revisit a topic after a few days to strengthen recall.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)

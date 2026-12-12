@@ -92,3 +92,7 @@ git push origin v1.5.0
 ~~~
 
 Replace the sample version with the next version required by the project's release policy. Confirm the working tree and commit before tagging.
+
+## References
+
+- [Git tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)

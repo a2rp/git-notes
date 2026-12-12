@@ -81,3 +81,7 @@ Open a change request, wait for required reviews and checks, address feedback in
 **Challenge:** Propose a minimal safe merge policy for a small production repository.
 
 **Solution:** Protect the default branch; require a reviewed change request, one independent approval, and passing build and test checks; prevent force-pushes; store deployment credentials in protected environment secrets; require approval before production deployment; and document who can handle urgent fixes. Review the policy periodically so obsolete checks do not block safe work.
+
+## References
+
+- [Protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches)

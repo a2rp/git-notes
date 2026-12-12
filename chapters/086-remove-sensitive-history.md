@@ -73,3 +73,7 @@ Ignore rules stop future untracked files from being added automatically. They do
 **Challenge:** A real credential was committed in `config/secrets.env`. Outline the safe response without printing the credential.
 
 **Solution:** Revoke the credential first; create a cleanup clone; use a reviewed history-rewrite operation to remove the path from all refs; inspect the rewritten history; coordinate collaborators; publish rewritten refs with an approved force-push; clean related artifacts and caches; then add ignore rules and a safe example file. Rotate any dependent systems to the new credential.
+
+## References
+
+- [GitHub removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository)

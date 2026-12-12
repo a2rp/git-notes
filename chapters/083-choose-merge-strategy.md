@@ -84,3 +84,7 @@ git merge --ff-only feature/report
 ~~~
 
 If Git refuses the fast-forward, stop and review the branch graph. Choose a merge or rebase strategy only after confirming the intended history.
+
+## References
+
+- [git merge strategies](https://git-scm.com/docs/merge-strategies)

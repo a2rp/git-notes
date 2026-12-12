@@ -87,3 +87,7 @@ git sparse-checkout disable
 ~~~
 
 The final command disables sparse checkout so the full tracked tree is available again.
+
+## References
+
+- [Partial clone](https://git-scm.com/docs/partial-clone)

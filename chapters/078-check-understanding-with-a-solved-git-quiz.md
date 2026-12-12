@@ -63,3 +63,7 @@ Choose one answer, then compare with the explanation.
 **Task:** Explain why git push can fail after a teammate publishes a commit.
 
 **Answer:** Local and remote histories diverged. Fetch, inspect both sides, integrate the teammate commit with an appropriate merge or rebase, test, then push. Do not overwrite the remote by force unless explicitly coordinated.
+
+## References
+
+- [Git documentation](https://git-scm.com/docs)

@@ -99,3 +99,7 @@ git config --show-origin --show-scope --get pull.ff
 ~~~
 
 The returned scope should be `local`, and the origin should be this repository's config file.
+
+## References
+
+- [git config](https://git-scm.com/docs/git-config)

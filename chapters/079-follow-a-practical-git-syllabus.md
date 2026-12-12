@@ -58,3 +58,7 @@ git diff origin/main...HEAD
 ~~~
 
 The result is a focused branch with a reviewable commit and a checked outgoing diff. The hosted review and merge happen after required checks and approval.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)

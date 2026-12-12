@@ -61,3 +61,7 @@ git diff origin/main...HEAD
 ~~~
 
 The outgoing diff contains only the staged quickstart change. The published branch tracks origin/docs/quickstart and is ready for review.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)
