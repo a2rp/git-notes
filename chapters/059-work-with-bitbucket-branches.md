@@ -51,3 +51,7 @@ git push -u origin feature/search
 ## Remember
 
 Use the hosting platform for project settings and review, and use Git history to track exactly what changed.
+
+## References
+
+- [Bitbucket branches](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/)

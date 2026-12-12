@@ -51,3 +51,7 @@ git push -u origin main
 ## Remember
 
 A hosted service stores and coordinates Git objects; your local repository still controls its own working tree, commits, and configuration.
+
+## References
+
+- [GitHub repositories](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)

@@ -51,3 +51,7 @@ git ls-remote origin
 ## Remember
 
 Use the hosting project for access control and collaboration, but keep a reviewable local Git history for every change.
+
+## References
+
+- [Git remotes](https://docs.gitlab.com/topics/git/)

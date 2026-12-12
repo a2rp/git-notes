@@ -50,3 +50,7 @@ git remote -v
 ## Remember
 
 Use the hosting platform for project settings and review, and use Git history to track exactly what changed.
+
+## References
+
+- [Bitbucket remote repositories](https://support.atlassian.com/bitbucket-cloud/docs/push-back-to-your-repository/)

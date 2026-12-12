@@ -52,3 +52,7 @@ git push -u origin docs/example
 ## Remember
 
 The exact interface may vary, but reviewable branches, reproducible builds, and clear diffs remain the same Git habits.
+
+## References
+
+- [Web IDE](https://docs.gitlab.com/user/project/web_ide/)

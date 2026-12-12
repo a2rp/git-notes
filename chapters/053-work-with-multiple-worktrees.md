@@ -52,3 +52,7 @@ git worktree list
 ## Remember
 
 A hosted service stores and coordinates Git objects; your local repository still controls its own working tree, commits, and configuration.
+
+## References
+
+- [git worktree](https://git-scm.com/docs/git-worktree)

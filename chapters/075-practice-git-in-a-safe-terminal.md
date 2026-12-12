@@ -64,3 +64,7 @@ git log --oneline -2
 ~~~
 
 The first commit contains first.txt only; the second adds second.txt. In PowerShell, create the files with Set-Content and use the same Git commands.
+
+## References
+
+- [Git tutorial](https://git-scm.com/docs/gittutorial)

@@ -52,3 +52,7 @@ git push -u origin feature/fix
 ## Remember
 
 Use the hosting platform for project settings and review, and use Git history to track exactly what changed.
+
+## References
+
+- [Fork a repository in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/fork-a-repository/)

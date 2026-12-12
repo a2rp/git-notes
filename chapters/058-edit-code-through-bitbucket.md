@@ -52,3 +52,7 @@ git push -u origin docs/update-readme
 ## Remember
 
 Use the hosting platform for project settings and review, and use Git history to track exactly what changed.
+
+## References
+
+- [Edit files in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/edit-a-file/)

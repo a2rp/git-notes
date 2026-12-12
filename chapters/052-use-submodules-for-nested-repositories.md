@@ -53,3 +53,7 @@ git commit -m "Add library submodule"
 ## Remember
 
 A hosted service stores and coordinates Git objects; your local repository still controls its own working tree, commits, and configuration.
+
+## References
+
+- [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)

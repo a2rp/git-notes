@@ -51,3 +51,7 @@ git -C notes-copy status -sb
 ## Remember
 
 A review request is a collaboration step around Git commits. Keep the branch focused and the description useful to reviewers.
+
+## References
+
+- [Clone a Git repository](https://docs.gitlab.com/topics/git/clone/)

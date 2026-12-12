@@ -52,3 +52,7 @@ git config core.hooksPath .githooks
 ## Remember
 
 Automate repeatable checks, keep credentials private, and review every history-changing operation before publishing.
+
+## References
+
+- [Git hooks](https://git-scm.com/docs/githooks)

@@ -62,3 +62,7 @@ git reflog
 **Task:** Explain the state after a file is edited, staged, edited again, and committed without staging the second edit.
 
 **Answer:** The commit contains the staged version from before the second edit. The later edit remains in the working tree. Check with git status and compare git diff with git diff --cached.
+
+## References
+
+- [Git glossary](https://git-scm.com/docs/gitglossary)

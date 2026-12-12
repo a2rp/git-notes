@@ -51,3 +51,7 @@ git log --oneline origin/main..HEAD
 ## Remember
 
 Use the hosting project for access control and collaboration, but keep a reviewable local Git history for every change.
+
+## References
+
+- [Create a pull request](https://support.atlassian.com/bitbucket-cloud/docs/create-a-pull-request/)

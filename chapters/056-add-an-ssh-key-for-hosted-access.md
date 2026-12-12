@@ -55,3 +55,7 @@ ssh-keygen -lf
 ## Remember
 
 A hosted service stores and coordinates Git objects; your local repository still controls its own working tree, commits, and configuration.
+
+## References
+
+- [GitHub SSH keys](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)

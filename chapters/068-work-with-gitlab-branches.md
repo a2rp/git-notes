@@ -51,3 +51,7 @@ git push -u origin feature/api
 ## Remember
 
 The exact interface may vary, but reviewable branches, reproducible builds, and clear diffs remain the same Git habits.
+
+## References
+
+- [GitLab branches](https://docs.gitlab.com/user/project/repository/branches/)

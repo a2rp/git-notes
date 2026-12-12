@@ -52,3 +52,7 @@ git status -sb
 ## Remember
 
 A review request is a collaboration step around Git commits. Keep the branch focused and the description useful to reviewers.
+
+## References
+
+- [Fork a project](https://docs.gitlab.com/user/project/repository/forking_workflow/)

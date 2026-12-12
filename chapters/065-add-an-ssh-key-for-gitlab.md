@@ -55,3 +55,7 @@ ssh-keygen -lf
 ## Remember
 
 Use the hosting project for access control and collaboration, but keep a reviewable local Git history for every change.
+
+## References
+
+- [GitLab SSH keys](https://docs.gitlab.com/user/ssh/)

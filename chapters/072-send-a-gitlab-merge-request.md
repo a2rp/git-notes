@@ -51,3 +51,7 @@ git log --oneline origin/main..HEAD
 ## Remember
 
 A review request is a collaboration step around Git commits. Keep the branch focused and the description useful to reviewers.
+
+## References
+
+- [Merge requests](https://docs.gitlab.com/user/project/merge_requests/)

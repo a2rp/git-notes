@@ -53,3 +53,7 @@ git commit -m "Add static project source"
 ## Remember
 
 The exact interface may vary, but reviewable branches, reproducible builds, and clear diffs remain the same Git habits.
+
+## References
+
+- [GitLab Pages](https://docs.gitlab.com/user/project/pages/)

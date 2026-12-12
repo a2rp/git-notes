@@ -53,3 +53,7 @@ git commit -m "Add project guide source"
 ## Remember
 
 Use the hosting platform for project settings and review, and use Git history to track exactly what changed.
+
+## References
+
+- [Bitbucket Pipelines](https://support.atlassian.com/bitbucket-cloud/docs/get-started-with-bitbucket-pipelines/)

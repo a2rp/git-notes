@@ -54,3 +54,7 @@ git log --oneline --decorate -5
 ~~~
 
 **Expected result:** The feature branch tracks origin/feature/summary, the commit appears in the log, and the staged change is recorded.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)
