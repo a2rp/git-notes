@@ -50,3 +50,7 @@ git status
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [Git documentation](https://git-scm.com/docs)

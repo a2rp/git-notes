@@ -48,3 +48,7 @@ git log -3 --oneline --decorate
 ## Remember
 
 Make changes deliberately, inspect them, and keep a clear commit history. Practice risky operations only in a disposable repository.
+
+## References
+
+- [Git documentation](https://git-scm.com/doc)

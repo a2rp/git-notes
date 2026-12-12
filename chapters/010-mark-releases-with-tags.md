@@ -51,3 +51,7 @@ git push origin v1.0.0
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [Git tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)

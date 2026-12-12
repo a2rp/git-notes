@@ -51,3 +51,7 @@ git ls-remote origin
 ## Remember
 
 A remote is a destination, not a backup by itself. Confirm what is published, protect credentials, and coordinate changes to shared branches.
+
+## References
+
+- [Managing remote repositories](https://docs.github.com/en/get-started/git-basics/managing-remote-repositories)

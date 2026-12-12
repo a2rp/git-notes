@@ -49,3 +49,7 @@ git config --show-origin --get user.name
 ## Remember
 
 Make changes deliberately, inspect them, and keep a clear commit history. Practice risky operations only in a disposable repository.
+
+## References
+
+- [Git configuration](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)

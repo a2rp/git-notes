@@ -51,3 +51,7 @@ git status --short
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [Interactive staging](https://git-scm.com/book/en/v2/Git-Tools-Interactive-Staging)

@@ -52,3 +52,7 @@ git status --short
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git stash](https://git-scm.com/docs/git-stash)

@@ -51,3 +51,7 @@ git commit -m "Rename draft to guide"
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git mv and git rm](https://git-scm.com/docs/git-mv)

@@ -51,3 +51,7 @@ git pull --ff-only
 ## Remember
 
 A remote is a destination, not a backup by itself. Confirm what is published, protect credentials, and coordinate changes to shared branches.
+
+## References
+
+- [git pull](https://git-scm.com/docs/git-pull)

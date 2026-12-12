@@ -49,3 +49,7 @@ git show COMMIT_ID -- README.md
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git blame](https://git-scm.com/docs/git-blame)

@@ -84,3 +84,7 @@ The final log contains the new commit. The working tree should be clean.
 ## Key habit
 
 Before every risky change, ask: which area will this command change, and can I inspect or recover the current state first?
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)

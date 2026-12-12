@@ -51,3 +51,7 @@ git status
 ## Remember
 
 Make changes deliberately, inspect them, and keep a clear commit history. Practice risky operations only in a disposable repository.
+
+## References
+
+- [git init](https://git-scm.com/docs/git-init)

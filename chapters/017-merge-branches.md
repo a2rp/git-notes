@@ -51,3 +51,7 @@ git log --graph --oneline --decorate -6
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git merge](https://git-scm.com/docs/git-merge)

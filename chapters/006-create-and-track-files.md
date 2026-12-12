@@ -51,3 +51,7 @@ git diff --cached
 ## Remember
 
 Make changes deliberately, inspect them, and keep a clear commit history. Practice risky operations only in a disposable repository.
+
+## References
+
+- [git add](https://git-scm.com/docs/git-add)

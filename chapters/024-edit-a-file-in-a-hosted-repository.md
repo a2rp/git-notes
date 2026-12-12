@@ -52,3 +52,7 @@ git push -u origin docs/fix-typo
 ## Remember
 
 A remote is a destination, not a backup by itself. Confirm what is published, protect credentials, and coordinate changes to shared branches.
+
+## References
+
+- [Editing files in GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)

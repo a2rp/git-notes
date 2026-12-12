@@ -49,3 +49,7 @@ git branch --show-current
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git log](https://git-scm.com/docs/git-log)

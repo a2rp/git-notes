@@ -50,3 +50,7 @@ git diff --cached -- notes.md
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [git diff](https://git-scm.com/docs/git-diff)

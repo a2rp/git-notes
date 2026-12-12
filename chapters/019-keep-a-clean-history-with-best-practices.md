@@ -51,3 +51,7 @@ git status --short
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [Pro Git book](https://git-scm.com/book/en/v2)

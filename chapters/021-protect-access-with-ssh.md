@@ -55,3 +55,7 @@ ssh-keygen -lf
 ## Remember
 
 Keep the change focused, use descriptive messages, and practice recovery commands in a disposable repository first.
+
+## References
+
+- [GitHub SSH authentication](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
